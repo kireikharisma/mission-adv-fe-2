@@ -1,0 +1,10 @@
+{
+  "users": [
+    {
+      "id": "df09",
+      "username": "admin",
+      "password": "Admin123_",
+      "avatar": "https://raw.githubusercontent.com/kireikharisma/mission-adv-fe-1/main/my-react-app/src/assets/images/account-image.png"
+    }
+  ]
+}
